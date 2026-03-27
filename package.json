@@ -1,0 +1,32 @@
+{
+  "name": "restrained-salmon-theme",
+  "displayName": "Restrained Salmon",
+  "description": "A port of the JetBrains Restrained Salmon theme.",
+  "version": "1.0.0",
+  "publisher": "YourName",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Restrained Salmon",
+        "uiTheme": "vs",
+        "path": "./themes/restrained-salmon-color-theme.json"
+      },
+      {
+        "label": "Restrained Coffee",
+        "uiTheme": "vs",
+        "path": "./themes/restrained-coffee-color-theme.json"
+      },
+      {
+        "label": "Restrained Mocha",
+        "uiTheme": "vs",
+        "path": "./themes/restrained-mocha-color-theme.json"
+      }
+    ]
+  }
+}
