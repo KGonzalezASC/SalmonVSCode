@@ -1,0 +1,8 @@
+id = "restrained-theme"
+name = "Restrained Theme"
+version = "0.1.0"
+schema_version = 1
+authors = ["Keithythefrog"]
+description = "Restrained Salmon, Coffee, and Mocha themes for Zed"
+repository = "https://github.com/local/restrained-salmon-theme"
+themes = ["themes/zed-restrained.json"]

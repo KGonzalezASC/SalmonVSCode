@@ -2,8 +2,9 @@
   "name": "restrained-salmon-theme",
   "displayName": "Restrained Salmon",
   "description": "A port of the JetBrains Restrained Salmon theme.",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "publisher": "YourName",
+  "repository": { "type": "git", "url": "https://github.com/local/restrained-salmon-theme" },
   "engines": {
     "vscode": "^1.74.0"
   },

@@ -8,12 +8,12 @@
     "editor.background": "#ece6dd",
     "editor.foreground": "#21201f",
     "editor.selectionBackground": "#eadccf",
-    "editor.inactiveSelectionBackground": "#dacbbc",
+    "editor.inactiveSelectionBackground": "#dacbbc88",
     "editor.lineHighlightBackground": "#e5dfcf",
     "editorCursor.foreground": "#000000",
     "editorWhitespace.foreground": "#c4beb8",
-    "editorIndentGuide.background": "#c4beb8",
-    "editorIndentGuide.activeBackground": "#6f6b67",
+    "editorIndentGuide.background1": "#c4beb8",
+    "editorIndentGuide.activeBackground1": "#6f6b67",
     "editorLineNumber.foreground": "#6f6b67",
     "editorLineNumber.activeForeground": "#470025",
     "editorGutter.background": "#d6d0c9",
@@ -77,7 +77,7 @@
         "string"
       ],
       "settings": {
-        "foreground": "#364100"
+        "foreground": "#2A8000"
       }
     },
     {
@@ -93,12 +93,28 @@
       "name": "Keywords",
       "scope": [
         "keyword",
+        "keyword.control",
+        "keyword.other",
+        "keyword.operator.new",
         "storage.type",
-        "storage.modifier",
-        "punctuation.separator.dot"
+        "storage.modifier"
       ],
       "settings": {
-        "foreground": "#000000",
+        "foreground": "#0062B8",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Keywords - Return / Throw / Await / If / Else",
+      "scope": [
+        "keyword.control.flow",
+        "keyword.control.return",
+        "keyword.control.throw",
+        "keyword.control.conditional",
+        "keyword.control.loop"
+      ],
+      "settings": {
+        "foreground": "#B80000",
         "fontStyle": "bold"
       }
     },
@@ -108,7 +124,7 @@
         "constant.language"
       ],
       "settings": {
-        "foreground": "#005377"
+        "foreground": "#0062B8"
       }
     },
     {
@@ -120,7 +136,7 @@
         "support.variable"
       ],
       "settings": {
-        "foreground": "#480084"
+        "foreground": "#7010C0"
       }
     },
     {
@@ -128,20 +144,24 @@
       "scope": [
         "entity.name.function",
         "meta.function-call",
-        "entity.name.function.call"
+        "entity.name.function.call",
+        "entity.name.function.member"
       ],
       "settings": {
-        "foreground": "#000000",
+        "foreground": "#B05000",
         "fontStyle": "bold"
       }
     },
     {
-      "name": "Classes",
+      "name": "Classes / Types",
       "scope": [
-        "entity.name.type.class"
+        "entity.name.type.class",
+        "entity.name.type",
+        "entity.other.inherited-class"
       ],
       "settings": {
-        "foreground": "#003048"
+        "foreground": "#007868",
+        "fontStyle": "bold"
       }
     },
     {
@@ -150,7 +170,50 @@
         "entity.name.type.interface"
       ],
       "settings": {
-        "foreground": "#364100"
+        "foreground": "#1A7A00",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Namespaces",
+      "scope": [
+        "entity.name.type.namespace",
+        "entity.name.namespace"
+      ],
+      "settings": {
+        "foreground": "#505050"
+      }
+    },
+    {
+      "name": "Enums",
+      "scope": [
+        "entity.name.type.enum"
+      ],
+      "settings": {
+        "foreground": "#7020B0",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Enum Members",
+      "scope": [
+        "variable.other.enummember",
+        "constant.other.enum"
+      ],
+      "settings": {
+        "foreground": "#4400C0",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "C# Attributes / Annotations",
+      "scope": [
+        "entity.name.type.attribute",
+        "storage.type.attribute"
+      ],
+      "settings": {
+        "foreground": "#A0006A",
+        "fontStyle": "italic"
       }
     },
     {
@@ -160,7 +223,7 @@
         "variable.other.member"
       ],
       "settings": {
-        "foreground": "#6c1d1b"
+        "foreground": "#9A1715"
       }
     },
     {
@@ -169,7 +232,7 @@
         "variable.other.constant.property"
       ],
       "settings": {
-        "foreground": "#120072"
+        "foreground": "#2800B0"
       }
     },
     {
@@ -178,7 +241,7 @@
         "variable.parameter"
       ],
       "settings": {
-        "foreground": "#005254"
+        "foreground": "#00686A"
       }
     },
     {
@@ -187,7 +250,7 @@
         "variable.other.global"
       ],
       "settings": {
-        "foreground": "#750042"
+        "foreground": "#B80000"
       }
     },
     {
@@ -198,7 +261,7 @@
         "storage.type.annotation"
       ],
       "settings": {
-        "foreground": "#750042"
+        "foreground": "#A0006A"
       }
     },
     {
@@ -217,7 +280,7 @@
         "entity.name.type.parameter"
       ],
       "settings": {
-        "foreground": "#28004e"
+        "foreground": "#5A10A0"
       }
     },
     {
@@ -229,5 +292,36 @@
         "foreground": "#21201f"
       }
     }
-  ]
+  ],
+  "semanticTokenColors": {
+    "namespace": { "foreground": "#505050" },
+    "type": { "foreground": "#007868", "bold": true },
+    "class": { "foreground": "#007868", "bold": true },
+    "class.static": { "foreground": "#007868", "bold": true, "italic": true },
+    "struct": { "foreground": "#007868", "bold": true },
+    "interface": { "foreground": "#1A7A00", "italic": true },
+    "enum": { "foreground": "#7020B0", "bold": true },
+    "enumMember": { "foreground": "#4400C0", "bold": true },
+    "typeParameter": { "foreground": "#5A10A0", "italic": true },
+    "method": { "foreground": "#B05000", "bold": true },
+    "method.static": { "foreground": "#B05000", "bold": true, "italic": true },
+    "function": { "foreground": "#B05000", "bold": true },
+    "property": { "foreground": "#9A1715" },
+    "property.static": { "foreground": "#2800B0" },
+    "field": { "foreground": "#9A1715" },
+    "field.static": { "foreground": "#2800B0" },
+    "variable": { "foreground": "#21201f" },
+    "variable.readonly": { "foreground": "#2800B0" },
+    "parameter": { "foreground": "#00686A" },
+    "keyword": { "foreground": "#0062B8", "bold": true },
+    "keyword.control": { "foreground": "#0062B8", "bold": true },
+    "modifier": { "foreground": "#0062B8", "bold": true },
+    "event": { "foreground": "#C06000" },
+    "delegate": { "foreground": "#7010C0" },
+    "label": { "foreground": "#A04000", "bold": true },
+    "stringLiteral": { "foreground": "#2A8000" },
+    "number": { "foreground": "#960000" },
+    "comment": { "foreground": "#6f6b67" },
+    "operator": { "foreground": "#21201f" }
+  }
 }
